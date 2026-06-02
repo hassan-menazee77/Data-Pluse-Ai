@@ -1,0 +1,6 @@
+{
+  "name": "AI Document Analytics",
+  "description": "A production-ready full-stack AI-powered Data Analysis SaaS to analyze PDF, Excel, CSV, and Word documents using Gemini-3.5-flash with automated charts, chats, and exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
